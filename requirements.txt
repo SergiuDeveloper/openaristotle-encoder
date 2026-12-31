@@ -1,0 +1,4 @@
+vllm
+peft
+transformers
+requests
